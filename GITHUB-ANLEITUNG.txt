@@ -1,0 +1,13 @@
+TheLionKing - von null auf GitHub
+
+1. Neues Repository auf github.com anlegen (+ -> New repository).
+2. Add file -> Upload files. Ziehe ALLE Dateien und Ordner aus dieser Zip hinein
+   (build.gradle, gradle.properties, settings.gradle, src, README.md ...).
+   Die Zip-Dateien selbst NICHT hochladen, sondern den entpackten Inhalt.
+3. Der versteckte Ordner ".github" wird oft nicht mit hochgeladen. Dann:
+   Add file -> Create new file, Name:  .github/workflows/build.yml
+   Inhalt: den Text aus "build.yml.kopie.txt" hineinkopieren. Commit changes.
+4. Reiter "Actions" -> "Build TheLionKing" laeuft automatisch (sonst "Run workflow").
+5. Nach dem gruenen Haken: Lauf anklicken -> unten "Artifacts" -> "thelionking-jar" herunterladen.
+6. Die Jar in den mods-Ordner legen. Alte Einzel-Jars (HugoAH Sell, StunSlam, Vault Loot, TotemGuard,
+   alte TheLionKing) loeschen. Noetig: Fabric API, YACL, owo-lib.
